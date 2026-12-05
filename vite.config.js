@@ -27,5 +27,6 @@ export default defineConfig({
   server:{
     host: '0.0.0.0',
   },
-  base: '/'
+  // Relative base: works on both user.github.io/repo/ and a custom domain.
+  base: './'
 })
