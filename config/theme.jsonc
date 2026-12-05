@@ -1,0 +1,17 @@
+{
+  /* Warm paper + indigo ink palette. Keep these values coordinated. */
+  "--theme-color": "#2f5670", /* Primary theme color for navigation indicators, accent lines, and decorations. */
+  "--theme-text-color": "#2f5670", /* Theme text color for headings, links, and emphasized text. */
+  "--theme-color-hover": "#24455c", /* General hover color for themed elements. */
+  "--theme-color-soft": "#7b98ab", /* Soft theme color for icons, tags, and secondary accents. */
+  "--theme-color-pale": "#cfdae1", /* Pale theme color for timelines, dates, and subtle borders. */
+  "--theme-color-border": "#a9bdca", /* Interactive theme border used for hover and focus states. */
+  "--theme-color-surface": "#f5f7f7", /* Light theme surface for tags and supporting information. */
+  "--theme-color-surface-soft": "#f8f9f8", /* Softer theme surface for year labels and hover states. */
+  "--theme-color-surface-strong": "#eaf0f3", /* Stronger theme surface for project category labels. */
+  "--theme-color-translucent": "rgba(47, 86, 112, 0.18)", /* Translucent theme color for light borders and overlays. */
+  "--theme-action-color": "#2f5670", /* Background color for primary action buttons. */
+  "--theme-action-hover": "#24455c", /* Hover background color for primary action buttons. */
+  "--theme-accent": "#a8442f", /* Cinnabar accent, used sparingly for the seal and markers. */
+  "--theme-paper": "#fbfaf6" /* Warm paper background. */
+}

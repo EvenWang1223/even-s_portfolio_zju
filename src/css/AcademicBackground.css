@@ -1,0 +1,175 @@
+.academic-section {
+    margin: 0 0 2.5rem;
+    scroll-margin-top: 84px;
+    text-align: left;
+}
+
+.academic-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.academic-details {
+    min-width: 0;
+}
+
+.academic-item-heading h3 {
+    margin: 0;
+    color: #2c3a46;
+    font-family: var(--font-serif);
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.academic-section .academic-subtitle {
+    margin: 0.3rem 0 0;
+    color: #626b74;
+    font-size: 0.8rem;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.academic-section .academic-description {
+    margin: 0.4rem 0 0;
+    color: #7a828a;
+    font-size: 0.77rem;
+    line-height: 1.75;
+    text-align: left;
+}
+
+/* Education: two quiet records with a left accent. */
+.education-path {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.education-path .academic-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 0 0.8rem;
+    align-items: start;
+    padding: 0.9rem 1.05rem;
+    border: 1px solid #eae6dc;
+    border-left: 2px solid var(--theme-color-pale);
+    border-radius: 8px;
+    background: #fff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.education-path .academic-item:hover {
+    border-left-color: var(--theme-color-soft);
+    box-shadow: 0 8px 20px rgba(47, 86, 112, 0.05);
+}
+
+.school-emblem {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    color: var(--theme-color-soft);
+}
+.school-emblem svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 1.4;
+}
+
+.education-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.2rem 1rem;
+    margin-top: 0.25rem;
+}
+.education-degree {
+    color: var(--theme-text-color);
+    font-size: 0.8rem;
+    line-height: 1.55;
+}
+.education-period {
+    color: #8b9298;
+    font-size: 0.72rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.academic-location {
+    grid-column: 2;
+    color: #9aa1a6;
+    font-size: 0.7rem;
+    margin-top: 0.25rem;
+}
+
+/* Awards: compact two-column rows on wide screens. */
+.awards-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.7rem;
+    padding: 0;
+    border-top: 1px solid #eee9de;
+}
+.awards-list .academic-item {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+    gap: 0.6rem;
+    align-items: start;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #eee9de;
+}
+
+.honor-emblem {
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 24px;
+    color: var(--theme-color-soft);
+}
+.honor-emblem svg {
+    width: 14px;
+    height: 14px;
+    stroke-width: 1.4;
+    fill: none;
+}
+
+.awards-list .academic-item-heading h3 {
+    font-family: var(--font-sans);
+    font-size: 0.81rem;
+    font-weight: 500;
+    line-height: 1.6;
+}
+.awards-list .academic-subtitle {
+    margin-top: 0.05rem;
+    color: var(--theme-color-soft);
+    font-size: 0.71rem;
+}
+.award-year {
+    padding-top: 0.1rem;
+    color: #93999f;
+    font-size: 0.68rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+    .awards-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .education-path .academic-item {
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: 0.6rem;
+        padding: 0.8rem;
+    }
+    .education-meta {
+        gap: 0.2rem 0.6rem;
+    }
+    .awards-list .academic-item {
+        grid-template-columns: 18px minmax(0, 1fr) auto;
+        gap: 0.5rem;
+    }
+}

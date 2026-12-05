@@ -1,0 +1,399 @@
+{
+  "site": {
+    "title": "Yiwen Wang · Academic Portfolio",
+    "description": "Yiwen Wang is an undergraduate in Software Engineering at Minzu University of China, incoming graduate student in Science and Technology Education at Zhejiang University, working on AI for Education and digital heritage.",
+    "copyrightName": "Yiwen Wang"
+  },
+  "ui": {
+    "nav": {
+      "about": "About",
+      "news": "News",
+      "education": "Education",
+      "projects": "Work",
+      "experience": "Experience",
+      "awards": "Honours"
+    },
+    "titles": {
+      "education": "Education",
+      "projects": "Selected Work",
+      "experience": "Experience",
+      "awards": "Honours & Awards"
+    },
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "langToggle": "中文",
+    "langToggleLabel": "切换到中文",
+    "lastUpdated": "Last updated",
+    "backToTop": "Back to top",
+    "moreProjects": "More course projects and team work are being organised.",
+    "roleLabel": "Role",
+    "teamNote": "Team project",
+    "prevImage": "Previous image",
+    "nextImage": "Next image",
+    "imageCounter": "Image {n} of {total}"
+  },
+  "hero": {
+    "name": "Yiwen Wang",
+    "latin": "王怡雯",
+    "title": "B.Eng. in Software Engineering · Incoming M.Ed. in Science and Technology Education, Zhejiang University",
+    "photo": "assets/profile-wang-photo.jpg",
+    "status": "Beijing · preparing my thesis and graduate study",
+    "descriptions": [
+      { "icon": "openai", "text": "AI for Education · Multi-agent systems and assessment" },
+      { "icon": "sparkles", "text": "Digital heritage · Front-end development and product design" },
+      { "icon": "camera", "text": "Head of publicity · Photography" }
+    ],
+    "primaryLinks": [
+      { "label": "Selected work", "url": "#projects" },
+      { "label": "Email me", "url": "mailto:19534220121@163.com" }
+    ],
+    "socialLinks": [
+      { "label": "Email", "icon": "email", "url": "mailto:19534220121@163.com" }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      [
+        { "text": "I'm Yiwen Wang, an undergraduate in Software Engineering at Minzu University of China (class of 2027), and an incoming graduate student in Science and Technology Education at Zhejiang University. My interest sits where technology meets education: my thesis will explore " },
+        { "text": "automated scoring of open-ended educational questions and reflective prompting", "strong": true },
+        { "text": ", and I hope to keep investigating how multi-agent systems can interact with and take root in real classrooms." }
+      ],
+      [
+        { "text": "As an undergraduate I have worked on several projects as both product lead and developer: I led a digital platform for China's four famous brocades, covering needs analysis, feature planning, UI design and front-end implementation; built a 3D exhibition hall and a data-visualisation site; and contributed to CHIME-Bench, a multimodal information extraction benchmark for humanities publications. These experiences have shaped a " },
+        { "text": "user-task-centred product practice", "strong": true },
+        { "text": " — first breaking a vague request into user scenarios, information architecture, interaction flows and deliverable pages, then testing whether the solution is genuinely usable and pleasant through interface feedback, task paths and front-end implementation." }
+      ],
+      [
+        { "text": "I am particularly drawn to human–computer interaction design, and to how people can gain " },
+        { "text": "clear, understandable and controllable", "strong": true },
+        { "text": " experiences between complex information and AI capabilities. In the heritage platform, I connected knowledge browsing, AI Q&A, pattern DIY and custom shopping into one coherent interaction path; in education, I want automated scoring and reflective prompting to become an interaction that helps learners understand feedback and form reflection, rather than a cold score. My technical background lets me judge whether an interaction is feasible, while my project experience has taken me from needs analysis and product planning through experience design to front-end implementation." }
+      ],
+      [
+        { "text": "I see myself as a product-manager-minded practitioner — " },
+        { "text": "technically literate, experience-driven and able to ship", "strong": true },
+        { "text": " — using interaction design to connect user needs with technical implementation. I am also increasingly convinced that a good technical product should understand people first, then build." }
+      ]
+    ],
+    "quote": {
+      "text": "To go far, start from where you are; to climb high, begin from the low.",
+      "author": "The Book of Rites"
+    }
+  },
+  "news": [
+    {
+      "date": "2026.09",
+      "segments": [
+        { "text": "Admitted to " },
+        { "text": "Zhejiang University", "strong": true },
+        { "text": " for a master's in Science and Technology Education." }
+      ]
+    },
+    {
+      "date": "2026.06",
+      "segments": [
+        { "text": "Received a " },
+        { "text": "National Second Prize", "strong": true },
+        { "text": " at the China Collegiate Computer Application Ability and Digital Literacy Competition." }
+      ]
+    },
+    {
+      "date": "2026.05",
+      "segments": [
+        { "text": "Completed the municipal-level Innovation and Entrepreneurship Training Programme; received a Provincial Second Prize at the China Collegiate Computer Design Competition." }
+      ]
+    },
+    {
+      "date": "2025.12",
+      "segments": [
+        { "text": "Received a " },
+        { "text": "National Third Prize", "strong": true },
+        { "text": " at the 17th Chinese Mathematics Competition (Non-Mathematics A)." }
+      ]
+    },
+    {
+      "date": "2025.10",
+      "segments": [
+        { "text": "Received a Provincial First Prize at the Beijing Digital Media Design Competition and a National Third Prize at the National Digital Media Technology Works and Creative Competition." }
+      ]
+    }
+  ],
+  "education": {
+    "items": [
+      {
+        "institution": "Zhejiang University",
+        "degree": "Science and Technology Education · M.Ed. (admitted)",
+        "period": "Enrolling 2027.09",
+        "location": "Hangzhou, China",
+        "field": "Research focus: AI for Education",
+        "description": "Multi-agent collaboration, reflective prompting, and automated scoring of open-ended educational questions."
+      },
+      {
+        "institution": "Minzu University of China",
+        "degree": "Software Engineering · B.Eng.",
+        "period": "2023.09 – 2027.06",
+        "location": "Beijing, China",
+        "field": "GPA 3.67 / 5.00 · Average 87.95 / 100 · Major rank 26 / 115 (22.6%)",
+        "description": "CET-4 608 · CET-6 537 · Intermediate English Test for International Communication (Good); Academic Second-Class Scholarship ×2, University Outstanding Social Practice Team ×2."
+      }
+    ]
+  },
+  "awards": {
+    "items": [
+      {
+        "title": "China Collegiate Computer Application Ability and Digital Literacy Competition",
+        "organization": "National Second Prize",
+        "year": "2026.06"
+      },
+      {
+        "title": "China Collegiate Computer Design Competition",
+        "organization": "Provincial Second Prize",
+        "year": "2026.05"
+      },
+      {
+        "title": "Beijing Collegiate Animation Design Competition",
+        "organization": "Provincial Second Prize",
+        "year": "2026.01"
+      },
+      {
+        "title": "17th Chinese Mathematics Competition (Non-Mathematics A)",
+        "organization": "National Third Prize",
+        "year": "2025.12"
+      },
+      {
+        "title": "National Digital Media Technology Works and Creative Competition",
+        "organization": "National Third Prize",
+        "year": "2025.10"
+      },
+      {
+        "title": "Beijing Collegiate Digital Media Design Competition",
+        "organization": "Provincial First Prize",
+        "year": "2025.10"
+      },
+      {
+        "title": "College Students' Innovation and Entrepreneurship Training Programme",
+        "organization": "Municipal-level completion",
+        "year": "2025.05"
+      },
+      {
+        "title": "Academic Second-Class Scholarship",
+        "organization": "University-level · twice",
+        "year": "2024 – 2025"
+      },
+      {
+        "title": "Outstanding Social Practice Team",
+        "organization": "University-level · twice",
+        "year": "2025"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "organization": "Youth League Publicity Department, Minzu University of China",
+      "role": "Head",
+      "period": "During undergraduate study",
+      "year": "PR",
+      "location": "Beijing",
+      "icon": "megaphone",
+      "details": [
+        {
+          "label": "Coordination: ",
+          "text": "organised the department's publicity schedule and contributed to story planning, copywriting and visual presentation."
+        },
+        {
+          "label": "Collaboration: ",
+          "text": "worked with student organisations on campaign materials, on-site documentation and wrap-up reports."
+        }
+      ]
+    },
+    {
+      "organization": "Campus Choir",
+      "role": "Vice Leader",
+      "period": "During undergraduate study",
+      "year": "Choir",
+      "location": "Beijing",
+      "icon": "music",
+      "details": [
+        {
+          "label": "Organising: ",
+          "text": "supported rehearsals, section assignments and performance scheduling, keeping the ensemble's rhythm steady."
+        },
+        {
+          "label": "On stage: ",
+          "text": "sang in campus and external concerts, carrying rehearsal chemistry onto the stage."
+        }
+      ]
+    },
+    {
+      "organization": "Innovation & Entrepreneurship Centre · Class Committee",
+      "role": "Officer · Psychology / Publicity / Organisation Representative",
+      "period": "During undergraduate study",
+      "year": "Service",
+      "location": "Beijing",
+      "icon": "users",
+      "details": [
+        {
+          "label": "Venture: ",
+          "text": "helped organise innovation events and prepare project applications and materials."
+        },
+        {
+          "label": "Class: ",
+          "text": "peer support, class activities and publicity; 133.5 hours of volunteering in total."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "yunjin",
+      "title": "Yunjin Jingwei",
+      "subtitle": "A digital platform for China's four famous brocades",
+      "meta": "Digital heritage",
+      "images": [
+        "assets/projects/yunjin-1.jpg",
+        "assets/projects/yunjin-2.jpg",
+        "assets/projects/yunjin-3.jpg",
+        "assets/projects/yunjin-4.jpg"
+      ],
+      "featured": true,
+      "role": "Project lead",
+      "text": "A digital platform for China's four famous brocades — Yunjin, Songjin, Shujin and Zhuangjin. The project proposes a three-part heritage model: decoding cultural genes, translating through digital media, and co-creating with communities. It includes a multimodal cultural knowledge base, a public website and a customised shopping mini-program with pattern DIY, an AI Q&A assistant, 3D / AR display and e-commerce. I led the project end to end: needs analysis, product planning, UI design, front-end and mini-program development, and the training of the brocade knowledge-base Q&A model.",
+      "tags": ["Product planning", "Front-end", "Mini-program", "LLM Q&A"],
+      "detail": {
+        "button": "View details",
+        "close": "Close",
+        "kicker": "Project detail",
+        "title": "Yunjin Jingwei",
+        "subtitle": "A brocade culture platform built on new media and digital technology",
+        "roleLabel": "Role",
+        "keywordLabel": "Keywords",
+        "role": "Project lead / Product lead",
+        "keywords": ["Digital heritage", "China's four famous brocades", "Multimodal knowledge base", "AI Q&A", "Pattern DIY", "Mini-program commerce", "Zero-to-one product planning", "Project management"],
+        "sections": [
+          {
+            "title": "1. Project overview",
+            "paragraphs": [
+              "“Yunjin Jingwei” is a brocade culture platform for the digital transmission of China's four famous brocades. The project proposes a three-part model — decoding cultural genes, translating through digital media, and co-creating with communities — to address the fragmentation of heritage knowledge, the high barrier to expression, weak reach among younger audiences, and the gap between cultural experience and purchase. It builds a multimodal cultural knowledge base and develops a website and a custom shopping mini-program, integrating pattern DIY, AI Q&A and e-commerce so that brocade culture moves from static display to a digital experience people can browse, question, create, buy and co-create.",
+              "As product lead I owned the definition and delivery of the product from zero to one: coordinating task allocation and the full timeline, analysing user and business needs, planning website and mini-program features, and designing the UI. I also built the website front-end and mini-program pages, and took part in building and training the Q&A model for the brocade knowledge base, bringing intelligent interaction with cultural knowledge into the product."
+            ]
+          },
+          {
+            "title": "2. My responsibilities and product output",
+            "blocks": [
+              {
+                "title": "2.1 Zero-to-one planning and needs analysis",
+                "bullets": [
+                  "Mapped user and business needs across cultural transmission, knowledge learning, pattern creation, custom purchase and community co-creation, identifying the core tasks and journeys of different user roles.",
+                  "Translated the three-part heritage model into a product structure: the multimodal knowledge base as the content foundation; the website and mini-program as digital media; pattern DIY, AI Q&A and the shop as entry points for interaction and conversion; and community co-creation as the mechanism for feedback and content accumulation.",
+                  "Set the MVP and iteration priorities: first make the knowledge base searchable, Q&A usable, DIY playable, products purchasable and pages demo-ready; then extend co-creation and operations."
+                ]
+              },
+              {
+                "title": "2.2 Feature planning and experience design",
+                "bullets": [
+                  "Defined the information architecture, feature list, core flows and page plans for the website and the custom shopping mini-program.",
+                  "Designed how the multimodal knowledge base is browsed, searched and organised, giving AI Q&A, pattern DIY and product recommendations a structured content foundation.",
+                  "Planned the AI Q&A: defined its scope and knowledge boundaries, and designed answer citations, fallback replies and bad-case feedback to limit the effect of hallucination on the accuracy of cultural communication.",
+                  "Designed the pattern DIY → preview → custom order journey, connecting cultural experience with e-commerce conversion; planned product display, custom purchase and conversion paths in the mini-program.",
+                  "Designed the UI, balancing heritage aesthetics with everyday usability, and kept the experience consistent across web and mini-program."
+                ]
+              },
+              {
+                "title": "2.3 Delivery and cross-functional coordination",
+                "bullets": [
+                  "Coordinated task allocation and the full timeline, breaking work into packages with milestones, deliverables and acceptance criteria.",
+                  "Used a task board, weekly meetings and reviews, and a risk list to connect content, design, development and testing, tracking scope changes and schedule risks.",
+                  "Focused on content accuracy, AI answer reliability, cross-platform consistency, development resources and release rhythm, driving issues to closure."
+                ]
+              },
+              {
+                "title": "2.4 Technical delivery and AI product capability",
+                "bullets": [
+                  "Built the website front-end and mini-program pages, and fed technical feasibility, development cost and interaction constraints back into product decisions, reducing rework caused by designs that could not be built.",
+                  "Took part in building and training the Q&A model for the brocade knowledge base, defining knowledge scope, corpus organisation, evaluation questions and iteration direction from the product side, and bringing intelligent cultural Q&A online."
+                ]
+              }
+            ]
+          },
+          {
+            "title": "3. Key features and product highlights",
+            "blocks": [
+              {
+                "title": "Multimodal cultural knowledge base",
+                "paragraphs": ["Structured around brocade history, craft, patterns and cultural meaning, supporting web browsing, AI Q&A, pattern DIY and e-commerce."]
+              },
+              {
+                "title": "AI Q&A",
+                "paragraphs": ["Natural-language interaction with the brocade knowledge base, with traceable answers, controlled boundaries and feedback fallbacks, making cultural knowledge easier to reach."]
+              },
+              {
+                "title": "Pattern DIY",
+                "paragraphs": ["Users can select, adjust and preview patterns before moving into custom purchase, forming a loop from cultural awareness to creative interaction and conversion."]
+              },
+              {
+                "title": "Custom shopping mini-program",
+                "paragraphs": ["Carries product display, the custom entry and the purchase flow, exploring lightweight commercial conversion for heritage content."]
+              },
+              {
+                "title": "Website",
+                "paragraphs": ["Handles brand presentation, knowledge browsing and platform entry, working with the mini-program across devices."]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chime-bench",
+      "title": "CHIME-Bench",
+      "subtitle": "An image-centric multimodal extraction benchmark for humanities publications",
+      "meta": "Research",
+      "image": "assets/projects/project-chime.jpg",
+      "text": "In humanities publications, images, captions and body-text evidence are separated by complex layouts and hard to structure. CHIME-Bench extracts traceable Image-Centric Multimodal Context Units (ICMCUs) from source documents, providing standardised data for document understanding, knowledge-base construction and multimodal model training. I contributed to benchmark design, the data-processing pipeline and the evaluation protocol.",
+      "tags": ["Multimodal", "Document understanding", "Dataset construction"]
+    },
+    {
+      "id": "guyi",
+      "title": "Fenghua Youyi",
+      "subtitle": "A twin digital exhibition hall for ethnic heritage and dance",
+      "meta": "Web3D",
+      "images": [
+        "assets/projects/fenghua-1.jpg",
+        "assets/projects/fenghua-2.jpg",
+        "assets/projects/fenghua-3.jpg",
+        "assets/projects/fenghua-4.jpg"
+      ],
+      "note": "Team project",
+      "text": "A browser-based twin exhibition hall built with Three.js and WebGL. The heritage hall presents six crafts — cloisonné, paper-cutting, shadow puppetry, Jinling folding fans and Nantong indigo calico — through first-person navigation, each with its own cultural dossier. The dance hall stages six ethnic dances with skeletal animation, switching movement and music together. A single wooden lattice door connects the two halls; the site supports Chinese and English and deploys as pure static files.",
+      "tags": ["Three.js", "First-person navigation", "Bilingual"]
+    },
+    {
+      "id": "feiyi",
+      "title": "Chronicle of Intangible Heritage",
+      "subtitle": "A data-visualisation site for intangible cultural heritage",
+      "meta": "Data visualisation",
+      "images": [
+        "assets/projects/feiyi-1.jpg",
+        "assets/projects/feiyi-2.jpg",
+        "assets/projects/feiyi-3.jpg",
+        "assets/projects/feiyi-4.jpg"
+      ],
+      "note": "Team project",
+      "text": "A scrolling narrative that connects the history, geography and transmission of China's intangible cultural heritage. Four threads — overview, tea culture, international recognition and domestic transmission — turn policy documents, project batches and category shares into a readable visual story through a classical palette, timelines, maps and charts.",
+      "tags": ["HTML / CSS / JS", "Scrollytelling", "Data visualisation"]
+    },
+    {
+      "id": "qingfeng",
+      "title": "Qingfeng Lianyun",
+      "subtitle": "An interactive site on the culture of integrity",
+      "meta": "Cultural digitalisation",
+      "images": [
+        "assets/projects/qingfeng-1.jpg",
+        "assets/projects/qingfeng-2.jpg",
+        "assets/projects/qingfeng-3.jpg",
+        "assets/projects/qingfeng-4.jpg"
+      ],
+      "text": "An interactive web narrative that traces the origins of integrity culture, organising historical ideas, a regional cultural map and stories of exemplary figures into a scroll-like reading path. Hand-drawn illustration, timelines and card layouts make a serious subject easier to enter and explore. The project asks how visual narrative can lower the reading threshold of civic themes.",
+      "tags": ["Web design", "Illustrated narrative", "Information architecture"]
+    }
+  ]
+}

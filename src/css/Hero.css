@@ -1,0 +1,201 @@
+.hero-grid {
+    width: 100%;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Arched portrait: a quiet frame rather than a floating ID photo. */
+.portrait-frame {
+    width: min(100%, 252px);
+    padding: 7px;
+    box-sizing: border-box;
+    border: 1px solid #e3ded1;
+    border-radius: 130px 130px 16px 16px;
+    background: linear-gradient(165deg, #ffffff 0%, #f6f3ea 100%);
+    box-shadow: 0 20px 45px rgba(47, 86, 112, 0.1), 0 2px 0 rgba(255, 255, 255, 0.9) inset;
+}
+
+.profile-pic {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 124px 124px 11px 11px;
+    filter: saturate(0.97);
+}
+
+.hero-meta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 1.15rem;
+    width: 100%;
+}
+
+.meta-name {
+    color: #22303c;
+    font-family: var(--font-serif);
+    font-size: 1.92rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+}
+
+.meta-latin {
+    margin-top: 0.32rem;
+    color: #94a0a9;
+    font-family: var(--font-sans);
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+}
+
+.meta-role {
+    margin-top: 0.7rem;
+    max-width: 16rem;
+    color: #5b6675;
+    font-size: 0.76rem;
+    line-height: 1.7;
+}
+
+.meta-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.36rem;
+    margin-top: 0.6rem;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid #e5e1d6;
+    border-radius: 999px;
+    background: #fbfaf5;
+    color: #7a8288;
+    font-size: 0.63rem;
+    line-height: 1.6;
+}
+.status-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #6f9c78;
+    box-shadow: 0 0 0 3px rgba(111, 156, 120, 0.14);
+}
+
+.meta-description {
+    display: grid;
+    gap: 0.38rem;
+    margin: 1.05rem 0 0.85rem;
+    font-size: 0.74rem;
+    color: #73808c;
+}
+
+.meta-description-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    line-height: 1.45;
+}
+
+.meta-description-row svg {
+    width: 0.9rem;
+    height: 0.9rem;
+    flex: 0 0 auto;
+    color: var(--theme-color-soft);
+    stroke-width: 1.7;
+}
+
+.meta-link {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-top: 0.15rem;
+}
+
+.meta-linkitem {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.22rem;
+    padding: 0.3rem 0.62rem;
+    border: 1px solid var(--theme-color-pale);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    color: var(--theme-text-color);
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.5;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.meta-linkitem:hover {
+    background: var(--theme-color-surface-strong);
+    border-color: var(--theme-color-border);
+    transform: translateY(-1px);
+}
+
+.contact-small {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1.15rem;
+    margin-top: 0.9rem;
+}
+
+.icon-link {
+    font-size: 1.18rem;
+    color: var(--theme-color-soft);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+.icon-link:hover {
+    color: var(--theme-text-color);
+    transform: translateY(-1px);
+}
+
+.small-text {
+    margin-top: 0.85rem;
+    color: #a8b0b5;
+    font-family: var(--font-sans);
+    font-size: 0.62rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+@media (max-height: 850px) and (min-width: 1101px) {
+    .portrait-frame { width: min(100%, 210px); }
+    .meta-name { font-size: 1.7rem; }
+    .meta-status { display: none; }
+    .meta-description { margin: 0.8rem 0 0.65rem; }
+}
+
+@media (max-width: 1100px) {
+    .portrait-frame {
+        width: min(56%, 218px);
+        margin-top: 2.4rem;
+    }
+
+    .hero-meta {
+        margin-top: 1rem;
+    }
+
+    .meta-name {
+        font-size: 1.8rem;
+    }
+
+    .meta-description {
+        width: 100%;
+        justify-items: center;
+    }
+
+    .meta-description-row {
+        justify-content: center;
+    }
+}

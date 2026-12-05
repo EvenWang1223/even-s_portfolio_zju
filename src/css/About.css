@@ -1,0 +1,102 @@
+.about {
+    margin: 0 0 2.5rem;
+}
+
+.intro-text {
+    text-align: justify;
+    text-justify: inter-ideograph;
+    color: #3f4954;
+    font-size: 0.845rem;
+    line-height: 1.92;
+}
+
+:lang(en) .intro-text {
+    text-align: left;
+}
+
+.callout {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.75rem;
+    padding: 0.95rem 1.1rem;
+    margin-top: 1.3rem;
+    border: 1px solid #e9e2d2;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #fdfbf5 0%, #f7f5ee 100%);
+    text-align: left;
+}
+
+.callout-icon {
+    grid-row: 1 / span 2;
+    padding-top: 0.2rem;
+    color: #b08a5e;
+}
+
+.callout-icon svg {
+    width: 0.95rem;
+    height: 0.95rem;
+    stroke-width: 1.7;
+}
+
+.callout-label {
+    grid-column: 2;
+    margin-bottom: 0.28rem;
+    color: var(--theme-color-soft);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.callout-body {
+    grid-column: 2;
+    margin: 0;
+}
+
+.callout-body p {
+    margin: 0;
+    color: #4a4438;
+    font-family: var(--font-serif);
+    font-size: 1.02rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0.04em;
+}
+
+.callout-quote .callout-body p::before {
+    content: "“";
+}
+
+.callout-quote .callout-body p::after {
+    content: "”";
+}
+
+.callout-body footer {
+    margin-top: 0.4rem;
+    color: #9b8a6f;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+.callout-body footer::before {
+    content: "— ";
+}
+
+@media (max-width: 700px) {
+    .callout { padding: 0.85rem 0.9rem; }
+    .callout-body p { font-size: 0.96rem; }
+    .intro-text { font-size: 0.82rem; }
+}
+
+.intro-text a{
+    color: #000000;
+    font-style: italic;
+}
+.intro-text a:hover {
+    color: var(--theme-color-pale);
+}
