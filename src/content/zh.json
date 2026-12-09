@@ -30,7 +30,9 @@
     "teamNote": "团队作品",
     "prevImage": "上一张",
     "nextImage": "下一张",
-    "imageCounter": "第 {n} 张，共 {total} 张"
+    "imageCounter": "第 {n} 张，共 {total} 张",
+    "viewOriginal": "查看原图",
+    "closeLightbox": "关闭原图"
   },
   "hero": {
     "name": "王怡雯",
@@ -249,10 +251,22 @@
       "subtitle": "中国四大名锦的非遗数字化传播平台",
       "meta": "非遗数字化",
       "images": [
-        "assets/projects/yunjin-1.jpg",
+        "assets/projects/yunjin-5.jpg",
+        "assets/projects/yunjin-6.jpg",
         "assets/projects/yunjin-2.jpg",
+        "assets/projects/yunjin-7.jpg",
+        "assets/projects/yunjin-8.jpg",
+        "assets/projects/yunjin-9.jpg",
+        "assets/projects/yunjin-10.jpg",
+        "assets/projects/yunjin-11.jpg",
+        "assets/projects/yunjin-1.jpg",
         "assets/projects/yunjin-3.jpg",
-        "assets/projects/yunjin-4.jpg"
+        "assets/projects/yunjin-12.jpg",
+        "assets/projects/yunjin-13.jpg",
+        "assets/projects/yunjin-14.jpg",
+        "assets/projects/yunjin-15.jpg",
+        "assets/projects/yunjin-4.jpg",
+        "assets/projects/yunjin-16.jpg"
       ],
       "featured": true,
       "role": "项目负责人",

@@ -30,7 +30,9 @@
     "teamNote": "Team project",
     "prevImage": "Previous image",
     "nextImage": "Next image",
-    "imageCounter": "Image {n} of {total}"
+    "imageCounter": "Image {n} of {total}",
+    "viewOriginal": "View original",
+    "closeLightbox": "Close"
   },
   "hero": {
     "name": "Yiwen Wang",
@@ -249,10 +251,22 @@
       "subtitle": "A digital platform for China's four famous brocades",
       "meta": "Digital heritage",
       "images": [
-        "assets/projects/yunjin-1.jpg",
+        "assets/projects/yunjin-5.jpg",
+        "assets/projects/yunjin-6.jpg",
         "assets/projects/yunjin-2.jpg",
+        "assets/projects/yunjin-7.jpg",
+        "assets/projects/yunjin-8.jpg",
+        "assets/projects/yunjin-9.jpg",
+        "assets/projects/yunjin-10.jpg",
+        "assets/projects/yunjin-11.jpg",
+        "assets/projects/yunjin-1.jpg",
         "assets/projects/yunjin-3.jpg",
-        "assets/projects/yunjin-4.jpg"
+        "assets/projects/yunjin-12.jpg",
+        "assets/projects/yunjin-13.jpg",
+        "assets/projects/yunjin-14.jpg",
+        "assets/projects/yunjin-15.jpg",
+        "assets/projects/yunjin-4.jpg",
+        "assets/projects/yunjin-16.jpg"
       ],
       "featured": true,
       "role": "Project lead",

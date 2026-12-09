@@ -1,5 +1,6 @@
-import React, { useCallback, useRef, useState } from "react";
-import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react";
 import "../css/Projects.css";
 import { useLanguage } from "../i18n/useLanguage";
 import ProjectDetail from "./ProjectDetail";
@@ -9,9 +10,62 @@ function ProjectTags({ tags = [] }) {
   return <ul className="project-tags">{tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>;
 }
 
+function ProjectLightbox({ images, index, title, t, closeLabel, onClose, onNavigate }) {
+  useEffect(() => {
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") onClose();
+      else if (event.key === "ArrowRight") onNavigate(1);
+      else if (event.key === "ArrowLeft") onNavigate(-1);
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [onClose, onNavigate]);
+
+  const single = images.length <= 1;
+
+  return createPortal(
+    <div
+      className="lightbox-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label={title}
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      {!single && (
+        <button type="button" className="lightbox-arrow is-prev" onClick={() => onNavigate(-1)} aria-label={t.ui.prevImage}>
+          <ChevronLeft size={20} aria-hidden="true" />
+        </button>
+      )}
+      <figure className="lightbox-figure">
+        <img className="lightbox-image" src={images[index]} alt={`${title} ${index + 1}`} />
+      </figure>
+      {!single && (
+        <button type="button" className="lightbox-arrow is-next" onClick={() => onNavigate(1)} aria-label={t.ui.nextImage}>
+          <ChevronRight size={20} aria-hidden="true" />
+        </button>
+      )}
+      <button type="button" className="lightbox-close" onClick={onClose} aria-label={closeLabel} title={closeLabel}>
+        <X size={18} aria-hidden="true" />
+      </button>
+      <span className="lightbox-count" aria-live="polite">
+        {index + 1} / {images.length}
+      </span>
+    </div>,
+    document.body
+  );
+}
+
 function ProjectMedia({ project, t }) {
   const images = project.images?.length ? project.images : [project.image];
   const [index, setIndex] = useState(0);
+  const [lightbox, setLightbox] = useState(null);
   const touchStartX = useRef(null);
   const total = images.length;
 
@@ -19,14 +73,12 @@ function ProjectMedia({ project, t }) {
     (delta) => setIndex((current) => (current + delta + total) % total),
     [total],
   );
-
-  if (total <= 1) {
-    return (
-      <div className="project-media-frame">
-        <img className="project-media" src={images[0]} alt={project.title} loading="lazy" decoding="async" />
-      </div>
-    );
-  }
+  const openLightbox = (i) => setLightbox(i);
+  const closeLightbox = useCallback(() => setLightbox(null), []);
+  const navigateLightbox = useCallback(
+    (delta) => setLightbox((current) => (current == null ? null : (current + delta + total) % total)),
+    [total],
+  );
 
   const handleKeyDown = (event) => {
     if (event.key === "ArrowRight") {
@@ -53,7 +105,7 @@ function ProjectMedia({ project, t }) {
 
   return (
     <div
-      className="project-media-frame has-carousel"
+      className={`project-media-frame${total > 1 ? " has-carousel" : ""}`}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
@@ -62,7 +114,7 @@ function ProjectMedia({ project, t }) {
         role="group"
         aria-roledescription="carousel"
         aria-label={project.title}
-        tabIndex={0}
+        tabIndex={total > 1 ? 0 : -1}
         onKeyDown={handleKeyDown}
       >
         {images.map((src, i) => (
@@ -74,40 +126,52 @@ function ProjectMedia({ project, t }) {
             loading={i === 0 ? "eager" : "lazy"}
             decoding="async"
             aria-hidden={i !== index}
+            role="button"
+            tabIndex={i === index ? 0 : -1}
+            aria-label={t.ui.viewOriginal}
+            onClick={() => openLightbox(i)}
+            onKeyDown={(event) => {
+              if (event.key === "Enter") openLightbox(i);
+            }}
           />
         ))}
       </div>
-      <button
-        type="button"
-        className="carousel-arrow is-prev"
-        onClick={() => go(-1)}
-        aria-label={t.ui.prevImage}
-      >
-        <ChevronLeft size={15} aria-hidden="true" />
-      </button>
-      <button
-        type="button"
-        className="carousel-arrow is-next"
-        onClick={() => go(1)}
-        aria-label={t.ui.nextImage}
-      >
-        <ChevronRight size={15} aria-hidden="true" />
-      </button>
-      <span className="carousel-count" aria-live="polite">
-        {index + 1} / {total}
-      </span>
-      <div className="carousel-dots">
-        {images.map((src, i) => (
-          <button
-            key={`dot-${src}`}
-            type="button"
-            className={`carousel-dot${i === index ? " is-active" : ""}`}
-            onClick={() => setIndex(i)}
-            aria-label={t.ui.imageCounter.replace("{n}", i + 1).replace("{total}", total)}
-            aria-current={i === index}
-          />
-        ))}
-      </div>
+      {total > 1 && (
+        <>
+          <button type="button" className="carousel-arrow is-prev" onClick={() => go(-1)} aria-label={t.ui.prevImage}>
+            <ChevronLeft size={15} aria-hidden="true" />
+          </button>
+          <button type="button" className="carousel-arrow is-next" onClick={() => go(1)} aria-label={t.ui.nextImage}>
+            <ChevronRight size={15} aria-hidden="true" />
+          </button>
+          <span className="carousel-count" aria-live="polite">
+            {index + 1} / {total}
+          </span>
+          <div className="carousel-dots">
+            {images.map((src, i) => (
+              <button
+                key={`dot-${src}`}
+                type="button"
+                className={`carousel-dot${i === index ? " is-active" : ""}`}
+                onClick={() => setIndex(i)}
+                aria-label={t.ui.imageCounter.replace("{n}", i + 1).replace("{total}", total)}
+                aria-current={i === index}
+              />
+            ))}
+          </div>
+        </>
+      )}
+      {lightbox != null && (
+        <ProjectLightbox
+          images={images}
+          index={lightbox}
+          title={project.title}
+          t={t}
+          closeLabel={t.ui.closeLightbox}
+          onClose={closeLightbox}
+          onNavigate={navigateLightbox}
+        />
+      )}
     </div>
   );
 }
