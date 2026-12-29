@@ -27,12 +27,12 @@ export function EducationSection() {
             {item.courses && (
               <details className="course-list" open>
                 <summary>{item.courses.label}</summary>
-                {item.courses.groups.map(group => (
-                  <div key={group.label}>
-                    <h4>{group.label}</h4>
-                    <ul>{group.names.map(name => <li key={name}>{name}</li>)}</ul>
-                  </div>
-                ))}
+                <ul>{item.courses.items.map(course => (
+                  <li key={course.name}>
+                    <span>{course.name}</span>
+                    <span className="course-score">{course.score}{item.courses.scoreSuffix}</span>
+                  </li>
+                ))}</ul>
               </details>
             )}
           </li>

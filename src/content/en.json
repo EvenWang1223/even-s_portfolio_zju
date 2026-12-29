@@ -138,63 +138,130 @@
         "field": "GPA 3.67 / 5.00 · Average 87.95 / 100 · Major rank 26 / 115 (22.6%)",
         "description": "CET-4 608 · CET-6 537 · Intermediate English Test for International Communication (Good); Academic Second-Class Scholarship ×2, University Outstanding Social Practice Team ×2.",
         "courses": {
-          "label": "Courses with scores of 85 or above (44)",
-          "groups": [
+          "label": "Major courses (85 or above · 30 courses)",
+          "items": [
             {
-              "label": "Major courses",
-              "names": [
-                "Integrated Programming Fundamentals Practicum",
-                "Introduction to Secure Software Substitution",
-                "Big Data Applications",
-                "Introduction to Software Engineering",
-                "Software Engineering Methods for Human–Computer Interaction",
-                "Android System Development",
-                "Algorithm Design and Analysis",
-                "Front-End Development",
-                "Software Project Management",
-                "Software Requirements Analysis",
-                "Operating Systems",
-                "Software Construction",
-                "Software Quality Assurance and Testing",
-                "Database Principles",
-                "Team Communication and Motivation",
-                "Software Design Practicum in Human–Computer Interaction and Multi-Device Information Fusion",
-                "Integrated Software Systems Analysis and Design Practicum",
-                "Engineering Ethics",
-                "Design Patterns",
-                "Software Design and Architecture",
-                "Networks and Computing",
-                "Integrated Software Engineering Practicum",
-                "J2EE-Based Web Platform Development",
-                "University Physics Laboratory II (Part 1)",
-                "University Physics II (Part 2)",
-                "University Physics Laboratory II (Part 2)",
-                "Information Management",
-                "Digital Logic",
-                "Probability and Mathematical Statistics",
-                "Data Structures and Software"
-              ]
+              "name": "Integrated Programming Fundamentals Practicum",
+              "score": 96
             },
             {
-              "label": "General education",
-              "names": [
-                "Basic Principles of Marxism",
-                "College English II",
-                "College English III",
-                "College English IV",
-                "Ethics and the Rule of Law",
-                "Outline of Modern Chinese History",
-                "Introduction to Mao Zedong Thought and the Theoretical System of Socialism with Chinese Characteristics",
-                "Introduction to Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era",
-                "Introduction to the Chinese National Community",
-                "College English I",
-                "Physical Education IV",
-                "Physical Education II",
-                "Physical Education I",
-                "Physical Education III"
-              ]
+              "name": "Introduction to Secure Software Substitution",
+              "score": 94
+            },
+            {
+              "name": "Big Data Applications",
+              "score": 94
+            },
+            {
+              "name": "Introduction to Software Engineering",
+              "score": 94
+            },
+            {
+              "name": "Software Engineering Methods for Human–Computer Interaction",
+              "score": 94
+            },
+            {
+              "name": "Android System Development",
+              "score": 93
+            },
+            {
+              "name": "Algorithm Design and Analysis",
+              "score": 92
+            },
+            {
+              "name": "Front-End Development",
+              "score": 92
+            },
+            {
+              "name": "Software Project Management",
+              "score": 91
+            },
+            {
+              "name": "Software Requirements Analysis",
+              "score": 91
+            },
+            {
+              "name": "Operating Systems",
+              "score": 91
+            },
+            {
+              "name": "Software Construction",
+              "score": 90
+            },
+            {
+              "name": "Software Quality Assurance and Testing",
+              "score": 90
+            },
+            {
+              "name": "Database Principles",
+              "score": 90
+            },
+            {
+              "name": "Team Communication and Motivation",
+              "score": 90
+            },
+            {
+              "name": "Software Design Practicum in Human–Computer Interaction and Multi-Device Information Fusion",
+              "score": 90
+            },
+            {
+              "name": "Integrated Software Systems Analysis and Design Practicum",
+              "score": 90
+            },
+            {
+              "name": "Engineering Ethics",
+              "score": 90
+            },
+            {
+              "name": "Design Patterns",
+              "score": 90
+            },
+            {
+              "name": "Software Design and Architecture",
+              "score": 89
+            },
+            {
+              "name": "Networks and Computing",
+              "score": 89
+            },
+            {
+              "name": "Integrated Software Engineering Practicum",
+              "score": 89
+            },
+            {
+              "name": "J2EE-Based Web Platform Development",
+              "score": 88
+            },
+            {
+              "name": "University Physics Laboratory II (Part 1)",
+              "score": 88
+            },
+            {
+              "name": "University Physics II (Part 2)",
+              "score": 88
+            },
+            {
+              "name": "University Physics Laboratory II (Part 2)",
+              "score": 88
+            },
+            {
+              "name": "Information Management",
+              "score": 87
+            },
+            {
+              "name": "Digital Logic",
+              "score": 87
+            },
+            {
+              "name": "Probability and Mathematical Statistics",
+              "score": 87
+            },
+            {
+              "name": "Data Structures and Software",
+              "score": 85
             }
-          ]
+          ],
+          "scoreSuffix": "/100"
         }
       }
     ]

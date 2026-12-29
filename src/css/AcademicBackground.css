@@ -182,12 +182,22 @@
     line-height: 1.55;
 }
 .course-list summary { cursor: pointer; font-weight: 650; }
-.course-list h4 { margin: 0.9rem 0 0.45rem; color: #555; }
 .course-list ul {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
     gap: 0.45rem 1.25rem;
     margin: 0;
-    padding-left: 1.2rem;
+    padding: 0;
+    list-style: none;
+    margin-top: 0.75rem;
 }
-.course-list li::marker { color: #888; }
+.course-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+    min-width: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.35rem;
+}
+.course-score { white-space: nowrap; font-weight: 650; font-variant-numeric: tabular-nums; }
