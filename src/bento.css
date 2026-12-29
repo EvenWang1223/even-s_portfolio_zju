@@ -193,3 +193,27 @@ body{min-height:100dvh}
  .board .interests .full-summary{display:none}
  .board .interests .compact-summary{display:inline}
 }
+
+/* Shared contact dialog, accessible from the homepage and all detail pages. */
+.topline .mail{display:flex;align-items:center;gap:10px}
+.footer-contact{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:none}
+.footer-contact:hover{text-decoration:underline}
+.contact-dialog{
+ width:min(400px,calc(100% - 32px));max-width:none;
+ max-height:calc(100dvh - 32px);padding:0;border:0;border-radius:26px;
+ margin:auto;background:#fff;color:#141414;
+ box-shadow:0 20px 70px #0003;overflow:auto
+}
+.contact-dialog::backdrop{background:#0005;backdrop-filter:blur(3px)}
+.contact-panel{position:relative;display:flex;flex-direction:column;align-items:center;padding:24px 26px 18px;text-align:center}
+.contact-close{position:absolute;top:12px;right:12px;width:36px;height:36px;padding:0;display:grid;place-items:center;border-radius:50%;background:#f1f1f1;color:#141414}
+.contact-pingu{width:118px;height:118px;object-fit:contain}
+.contact-panel h2{font-size:25px;margin:5px 0 18px;line-height:1.2;letter-spacing:-.035em;color:#141414}
+.contact-address{width:100%;min-width:0;box-sizing:border-box;border:1px solid #ddd;border-radius:12px;padding:12px 9px;text-align:center;font:600 clamp(13px,4vw,16px)/1.5 var(--font-sans);background:#f8f8f8;color:#141414}
+.contact-copy{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;margin-top:10px;padding:11px;background:#141414;color:white;font-weight:600}
+.contact-copy:hover{background:#393939}
+.contact-status{min-height:1.4em;margin:10px 0 0;color:#555;font-size:12px}
+@media(max-width:620px){
+ .topline .mail{gap:6px}
+ .contact-panel{padding:20px 18px 16px}
+}

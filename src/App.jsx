@@ -1,5 +1,5 @@
-import { createElement, useEffect, useState } from 'react'
-import {ArrowUpRight,ArrowLeft,Mail,Paintbrush,Compass,Waves,GraduationCap} from 'lucide-react'
+import { createElement, useEffect, useRef, useState } from 'react'
+import {ArrowUpRight,ArrowLeft,Mail,Paintbrush,Compass,Waves,GraduationCap,Copy,Check,X} from 'lucide-react'
 import About from './components/About'
 import Experience from './components/Experience'
 import './App.css'
@@ -38,6 +38,31 @@ function Portfolio(){
   const {t,lang,toggle}=useLanguage()
   const zh=lang==='zh'
   const [page,setPage]=useState(location.hash.slice(1))
+  const contactDialog=useRef(null)
+  const emailField=useRef(null)
+  const [copyStatus,setCopyStatus]=useState('idle')
+  const email=t.hero.socialLinks.find(link=>link.icon==='email').url.slice(7)
+
+  function openContact(){
+    setCopyStatus('idle')
+    contactDialog.current.showModal()
+  }
+
+  async function copyEmail(){
+    try {
+      await navigator.clipboard.writeText(email)
+      setCopyStatus('copied')
+    } catch {
+      // Older browsers may require a selected input for clipboard access.
+      emailField.current.focus()
+      emailField.current.select()
+      try {
+        setCopyStatus(document.execCommand('copy')?'copied':'manual')
+      } catch {
+        setCopyStatus('manual')
+      }
+    }
+  }
   useEffect(()=>{
     function navigate(){
       setPage(location.hash.slice(1))
@@ -58,7 +83,7 @@ function Portfolio(){
     <header className={active ? "topline pinned" : "topline"}>
       {active ? <a className="return" href="#home"><ArrowLeft size={18}/>{zh?'返回首页':'Overview'}</a> : <a href="#home"><img src={gu('icon.png')} alt=""/>Yiwen Wang</a>}
       <div><button onClick={toggle}>{zh?'EN':'中文'}</button>
-      <a className="mail" href={t.hero.socialLinks[0].url}><Mail size={16}/>{zh?'联系我':'Email me'}</a></div>
+      <button className="mail" type="button" aria-haspopup="dialog" onClick={openContact}><Mail size={16}/>{zh?'联系我':'Email me'}</button></div>
     </header>
     {active?<main className="reader" key={page}>
       {page in stickers && <span className="detail-sticker" aria-hidden="true" style={{
@@ -98,7 +123,22 @@ function Portfolio(){
         <img src={gu('0.webp')} alt=""/>
       </Tile>
     </main>}
-    <footer className="sign">© {new Date().getFullYear()} Yiwen Wang <a href={t.hero.socialLinks[0].url}>{t.hero.socialLinks[0].url.slice(7)}</a></footer>
+    <footer className="sign">© {new Date().getFullYear()} Yiwen Wang <button className="footer-contact" type="button" aria-haspopup="dialog" onClick={openContact}>{email}</button></footer>
+    <dialog ref={contactDialog} className="contact-dialog" aria-labelledby="contact-title" onClick={event=>{
+      if(event.target===event.currentTarget) contactDialog.current.close()
+    }}>
+      <div className="contact-panel">
+        <button type="button" className="contact-close" aria-label={zh?'关闭':'Close'} onClick={()=>contactDialog.current.close()}><X size={20}/></button>
+        <img className="contact-pingu" src={gu('3.webp')} alt=""/>
+        <h2 id="contact-title">{zh?'联系我':'Get in touch'}</h2>
+        <input ref={emailField} className="contact-address" aria-label={zh?'邮箱地址':'Email address'} type="text" inputMode="email" readOnly value={email} onFocus={event=>event.target.select()}/>
+        <button type="button" className="contact-copy" onClick={copyEmail}>
+          {copyStatus==='copied'?<Check size={18}/>:<Copy size={18}/>}
+          {copyStatus==='copied'?(zh?'已复制':'Copied!'):(zh?'复制邮箱':'Copy email')}
+        </button>
+        <p className="contact-status" role="status">{copyStatus==='copied'?(zh?'邮箱已复制到剪贴板':'Email copied to clipboard'):copyStatus==='manual'?(zh?'请长按或使用系统复制选中的邮箱':'Press and hold or use your system’s copy command'):' '}</p>
+      </div>
+    </dialog>
   </div>
 }
 export default function App(){return <LanguageProvider><Portfolio/></LanguageProvider>}
