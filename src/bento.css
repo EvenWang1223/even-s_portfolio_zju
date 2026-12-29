@@ -48,11 +48,12 @@ body{background:#eee;color:#141414}
 .schools{width:72%;font-size:14px;gap:6px}
 .schools svg{flex:none}
 .reader{background:#fff;border-radius:26px;padding:clamp(20px,5vw,64px);min-height:60vh}
-.topline.pinned{position:fixed;inset:0 0 auto;z-index:40;background:#eee;padding:0 max(3.5%,calc(50% - 600px));box-sizing:border-box}
+.folio:not(.overview){--nav-height:calc(80px + env(safe-area-inset-top,0px));padding-top:var(--nav-height)}
+.topline.pinned{height:var(--nav-height);position:fixed;inset:0 0 auto;z-index:40;background:#eee;padding:env(safe-area-inset-top,0px) max(3.5%,calc(50% - 600px)) 0;box-sizing:border-box}
 .topline.pinned .return{font:600 14px var(--font-sans);letter-spacing:0;background:white;border-radius:28px;padding:11px 16px}
 .topline.pinned .return:hover{color:white;background:#111}
-.pinned + .reader{margin-top:80px}
-@media(max-width:620px){.pinned + .reader{margin-top:68px}.topline.pinned .return{padding:10px 12px}}
+.reader > section{scroll-margin-top:calc(var(--nav-height) + 118px)}
+@media(max-width:620px){.folio:not(.overview){--nav-height:calc(68px + env(safe-area-inset-top,0px))}.topline.pinned .return{padding:10px 12px}}
 .reader .card-title,.hobbies h2{font-size:28px;letter-spacing:-.04em}
 .reader .intro-text,.reader .exp-details,.reader .project-text{font-size:15px;color:#383838}
 .reader :is(.callout,.timeline-year,.org-logo-container,.academic-item,.project-meta,.project-tags li,.exp-period,.timeline-container:before,.timeline-container:after,.project-note-tag){filter:grayscale(1)}
@@ -82,7 +83,7 @@ body{background:#eee;color:#141414}
  .tile.campus .kicker,.tile.awards .kicker{font-size:8px}
 }
 @keyframes across{from{background-position-x:0}to{background-position-x:120%}}
-.detail-sticker{display:block;width:74px;height:74px;background-size:300% 200%;margin:-22px auto 10px}
+.detail-sticker{display:block;width:74px;height:74px;background-size:300% 200%;margin:0 auto 10px}
 body{min-height:100dvh}
 .overview{
  --pad:min(2vw,3dvh);
