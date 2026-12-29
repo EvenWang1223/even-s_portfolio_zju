@@ -65,6 +65,7 @@ const images = {
 };
 
 function resolveAsset(path) {
+  if (path?.startsWith("cases/")) return import.meta.env.BASE_URL + path;
   const asset = images[path];
   if (!asset) throw new Error(`Content references an unknown asset: ${path}`);
   return asset;

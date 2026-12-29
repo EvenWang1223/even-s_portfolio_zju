@@ -39,7 +39,7 @@ export default function Header() {
     <header style={{ "--nav-count": NAV_ITEMS.length }} className={`header-wrapper ${scrolled ? "is-scrolled" : ""} ${menuOpen ? "menu-open" : ""}`}>
       <div className="header-container">
         <button className="header-name brand-button" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
-          <span className="brand-seal" aria-hidden="true">雯</span>
+          <img width="38" height="38" src={import.meta.env.BASE_URL + "gu/icon.png"} alt="" />
           <span className="brand-name">
             {t.hero.name}
             <span className="brand-latin">{t.hero.latin}</span>

@@ -30,9 +30,11 @@ export default function Hero() {
     <div className="hero-grid">
       <div className="hero-left">
         <div className="portrait-frame">
+          <img className="polar" src={import.meta.env.BASE_URL + "gu/0.webp"} alt="" />
           <img src={hero.photo} alt={hero.name} className="profile-pic" draggable={false} fetchPriority="high" />
         </div>
         <div className="hero-meta">
+          <span className="edition">PERSONAL PORTFOLIO</span>
           <div className="meta-name">{hero.name}</div>
           <div className="meta-latin">{hero.latin}</div>
           <div className="meta-role">{hero.title}</div>

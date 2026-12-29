@@ -9,7 +9,7 @@ const roleIcons = {
   users: Users,
 };
 
-export default function Experience() {
+export default function Experience({ campus = false }) {
   const { t } = useLanguage();
   const timelineRef = useRef(null);
 
@@ -57,15 +57,15 @@ export default function Experience() {
       timeline.style.removeProperty("--timeline-track-height");
       items.forEach((item) => item.classList.remove("is-passed", "is-current"));
     };
-  }, [t]);
+  }, [t, campus]);
 
   return (
     <section className="experience" id="experience">
       <div className="section-heading">
-        <h2 className="card-title">{t.ui.titles.experience}</h2>
+        <h2 className="card-title">{campus ? t.campusTitle : t.workTitle}</h2>
       </div>
       <div className="timeline-container" ref={timelineRef}>
-        {t.experience.map((experience) => {
+        {(campus ? t.experience.slice(2) : t.experience.slice(0,2)).map((experience) => {
           const Icon = roleIcons[experience.icon] ?? Users;
           return (
             <article className="timeline-item" key={experience.organization}>

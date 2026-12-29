@@ -1,0 +1,130 @@
+html:root{
+ --theme-color:#161616!important;--theme-text-color:#151515!important;--theme-color-hover:#555!important;
+ --theme-action-color:#111!important;--theme-action-hover:#333!important;--theme-accent:#111!important;
+ --theme-color-pale:#ddd!important;--theme-color-soft:#666!important;--theme-color-surface:#f5f5f5!important;
+ --theme-color-border:#ccc!important;--theme-color-surface-strong:#eee!important;
+ --theme-color-surface-soft:#fafafa!important;--theme-color-translucent:#0001!important;
+ --font-serif:var(--font-sans);background:#eee
+}
+body{background:#eee;color:#141414}
+.folio{width:min(1200px,93%);margin:auto}
+.topline,.topline a,.topline div,.return,.sign,.schools{display:flex;align-items:center;gap:10px}
+.topline,.sign{justify-content:space-between;height:80px}
+.topline>a{font:bold 22px Arial;letter-spacing:-1px}
+.topline img{width:44px}
+.topline button{background:none;font-weight:650;color:#161616}
+.topline .mail{border-radius:30px;background:#141414;color:white;padding:9px 19px;font-size:14px}
+.sign,.sign a{font:12px Arial;color:#555;height:58px}
+.sign a{height:auto}
+.board{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;grid-template-rows:clamp(228px,29vh,300px) clamp(240px,32vh,320px) clamp(195px,22vh,260px)}
+.board .tile{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden;margin:0;padding:clamp(20px,2.2vw,34px);border-radius:27px;background:white;color:#141414;transition:transform .2s,box-shadow .2s;line-height:1.4;min-width:0}
+.tile>strong{font-size:clamp(24px,2.3vw,36px);line-height:1.15;margin:18px 0 12px;color:inherit;letter-spacing:-.04em;font-weight:700}
+.kicker{font:600 11px/1.3 monospace;letter-spacing:.1em;opacity:.7}
+.jump{position:absolute;top:20px;right:20px;border-radius:50%;padding:6px;background:#0000000a;width:19px;height:19px;box-sizing:content-box;transition:transform .2s}
+.board .about,.board .interests{grid-column:span 7}
+.board .experience,.board .projects,.board .education{grid-column:span 5}
+.board .campus{grid-column:span 4}
+.board .awards{grid-column:span 3}
+.board .about strong{font-size:clamp(44px,4.5vw,72px);letter-spacing:-.06em}
+.tile .portrait{position:absolute;right:0;top:0;width:41%;height:100%;object-fit:cover;object-position:50% 13%;z-index:-1}
+.about .jump{background:white}
+.sub,.schools{font-size:clamp(13px,1.08vw,16px);line-height:1.65;opacity:.82}
+.about .sub{width:60%}
+.small{margin-top:auto;font-size:13px}
+.workline{display:flex;align-items:baseline;justify-content:space-between;width:100%;border-top:1px solid #ddd;padding:12px 0;gap:8px;font-size:14px}
+.workline b{font-size:16px}
+.workline span{color:#555}
+.board .projects{background:#171717;color:white}
+.projects .jump{background:#ffffff20}
+.prints{position:absolute;inset:56% 7% 0}
+.prints img{position:absolute;top:10%;width:52%;aspect-ratio:1.4;object-fit:cover;object-position:top;border:4px solid white;border-radius:9px;box-shadow:0 0 20px #1115;transition:transform .3s}
+.prints img:first-child{transform:rotate(-11deg);left:0}
+.prints img:nth-child(2){transform:rotate(10deg);right:0}
+.prints img:last-child{left:23%;top:0;transform:rotate(-2deg)}
+.tile:is(.education,.interests,.awards)>img{position:absolute;right:4%;bottom:0;width:30%;max-height:95%;object-fit:contain;filter:drop-shadow(0 5px 4px #0001)}
+.tile.awards>img{height:60%;width:58%;right:-1%}
+.tile.interests>img{height:88%;transform:rotate(7deg)}
+.interests .sub{max-width:66%}
+.schools{width:72%;font-size:14px;gap:6px}
+.schools svg{flex:none}
+.motion{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:68%;height:auto;aspect-ratio:304/168;max-width:244px;background-size:600% 400%;background-position:40% 33.3333%}
+.reader{background:#fff;border-radius:26px;padding:clamp(20px,5vw,64px);min-height:60vh}
+.topline.pinned{position:fixed;inset:0 0 auto;z-index:40;background:#eee;padding:0 max(3.5%,calc(50% - 600px));box-sizing:border-box}
+.topline.pinned .return{font:600 14px var(--font-sans);letter-spacing:0;background:white;border-radius:28px;padding:11px 16px}
+.topline.pinned .return:hover{color:white;background:#111}
+.pinned + .reader{margin-top:80px}
+@media(max-width:620px){.pinned + .reader{margin-top:68px}.topline.pinned .return{padding:10px 12px}}
+.reader .card-title,.hobbies h2{font-size:28px;letter-spacing:-.04em}
+.reader .intro-text,.reader .exp-details,.reader .project-text{font-size:15px;color:#383838}
+.reader :is(.callout,.timeline-year,.org-logo-container,.academic-item,.project-meta,.project-tags li,.exp-period,.timeline-container:before,.timeline-container:after,.project-note-tag){filter:grayscale(1)}
+.hobbies{max-width:690px;margin:auto}
+.hobbies p{display:flex;gap:20px;font-size:17px;line-height:1.9;border-top:1px solid #ddd;padding:20px 0}
+.hobbies svg{flex:none;margin-top:5px}
+.hobbies img{width:140px;display:block;margin:auto}
+@media(hover:hover){
+ .board .tile:hover{transform:translateY(-3px);box-shadow:0 9px 20px #0001}
+ .tile:hover .jump{transform:rotate(45deg)}
+ .tile:hover .prints img:last-child{transform:translateY(-9px)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .campus:is(:hover,:focus-visible) .motion{animation:across .6s steps(6) 4,down 2.4s steps(4) 1}
+}
+@keyframes across{from{background-position-x:0}to{background-position-x:120%}}
+@keyframes down{from{background-position-y:0}to{background-position-y:133.3333%}}
+@media(max-width:1050px){
+ .motion{max-width:185px}
+ .tile.awards>img{height:48%}
+ .workline,.workline b{font-size:13px}
+}
+@media(max-width:840px){
+ .board{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:235px}
+ .board .tile{grid-column:span 1}
+ .board .about{grid-column:span 2}
+ .tile.interests>img,.tile.education>img{height:45%}
+ .tile.interests .sub,.schools{max-width:100%;width:100%}
+ .tile.interests>img{height:32%}
+}
+@media(max-width:620px){
+ .topline{height:68px}
+ .topline>a{font-size:17px;gap:4px}
+ .topline img{width:34px}
+ .topline .mail{padding:7px 12px;font-size:12px}
+ .topline div{gap:2px}
+ .board{gap:10px;grid-auto-rows:auto}
+ .board .tile{grid-column:span 2;border-radius:21px;padding:20px;min-height:160px;box-sizing:border-box}
+ .board .about,.board .projects{min-height:218px}
+ .board .campus,.board .awards{grid-column:span 1;min-height:226px;padding:16px}
+ .board .campus strong,.board .awards strong{font-size:21px}
+ .tile .jump{width:15px;height:15px;top:10px;right:10px;padding:4px}
+ .kicker{font-size:9px;letter-spacing:.04em}
+ .workline:last-child{padding-bottom:0}
+ .tile .sub{font-size:13px}
+ .tile.interests .sub,.schools{max-width:70%;font-size:13px}
+ .tile.interests>img,.tile.education>img{height:65%;right:1%}
+ .motion{width:96%}
+ .sign,.sign a{font-size:10px}
+ .board .about strong{max-width:62%;font-size:36px}
+ .tile.awards>img{width:78%}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.dance{display:block;margin:0 auto -1px;width:120px;aspect-ratio:200/188;background-size:600% 300%;background-position:20% 100%}
+.hobbies{border-bottom:1px solid #ddd}
+@media(prefers-reduced-motion:no-preference){
+ .dance,.dance:hover{animation:across .5s steps(6) 3,dance-row 1.5s steps(3)}
+ .dance:hover{animation-name:across,replay-row}
+}
+@keyframes dance-row{from{background-position-y:0}to{background-position-y:150%}}
+@keyframes replay-row{from{background-position-y:0}to{background-position-y:150%}}
+@media(max-width:375px){
+ .topline a,.topline button{white-space:nowrap}
+ .topline button{padding:6px}
+ .topline .mail{padding:7px 9px}
+ .topline>a{font-size:15px}
+ .about .small{margin-top:12px}
+ .tile.campus .kicker,.tile.awards .kicker{font-size:8px}
+}
+@media(min-width:621px) and (max-width:840px){
+ .board .tile.interests,.board .tile.education{min-height:235px}
+ .tile.interests>img,.tile.education>img{height:30%}
+ .board{grid-auto-rows:minmax(235px,auto)}
+}

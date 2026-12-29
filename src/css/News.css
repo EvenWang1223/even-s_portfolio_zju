@@ -2,8 +2,8 @@
     margin: 0;
     padding: 0.35rem 0.9rem;
     border-radius: 8px;
-    background: #fcfbf7;
-    border: 1px solid #ece8de;
+    background: #fafafa;
+    border: 1px solid #ddd;
 }
 
 .news-list li {
@@ -13,7 +13,7 @@
     align-items: baseline;
     font-size: 0.79rem;
     line-height: 1.7;
-    border-bottom: 1px dashed #e7e2d6;
+    border-bottom: 1px dashed #ddd;
 }
 
 .news-list li:last-child {
@@ -29,11 +29,11 @@
 }
 
 .news-content {
-    color: #4d5661;
+    color: #333;
 }
 
 .news-ref {
-    color: #2c3a46;
+    color: #111;
     font-weight: 600;
     font-style: normal;
     text-decoration: none;

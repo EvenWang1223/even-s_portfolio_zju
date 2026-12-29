@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import '@fontsource-variable/newsreader'
 import './index.css'
 import App from './App.jsx'
+import "./bento.css"
 import { applyTheme } from './theme.js'
 
 // Reload starts at the top; ordinary visits retain anchor navigation.

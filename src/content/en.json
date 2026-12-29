@@ -1,4 +1,5 @@
 {
+  "campusTitle": "Campus life", "workTitle": "Internships",
   "site": {
     "title": "Yiwen Wang · Academic Portfolio",
     "description": "Yiwen Wang is an undergraduate in Software Engineering at Minzu University of China, incoming graduate student in Science and Technology Education at Zhejiang University, working on AI for Education and digital heritage.",
@@ -147,16 +148,6 @@
         "year": "2026.06"
       },
       {
-        "title": "China Collegiate Computer Design Competition",
-        "organization": "Provincial Second Prize",
-        "year": "2026.05"
-      },
-      {
-        "title": "Beijing Collegiate Animation Design Competition",
-        "organization": "Provincial Second Prize",
-        "year": "2026.01"
-      },
-      {
         "title": "17th Chinese Mathematics Competition (Non-Mathematics A)",
         "organization": "National Third Prize",
         "year": "2025.12"
@@ -172,9 +163,23 @@
         "year": "2025.10"
       },
       {
+        "title": "China Collegiate Computer Design Competition",
+        "organization": "Provincial Second Prize",
+        "year": "2026.05"
+      },
+      {
+        "title": "Beijing Collegiate Animation Design Competition",
+        "organization": "Provincial Second Prize",
+        "year": "2026.01"
+      },
+      {
         "title": "College Students' Innovation and Entrepreneurship Training Programme",
         "organization": "Municipal-level completion",
         "year": "2025.05"
+      },
+      {
+        "title": "College Student Market Research Competition",
+        "organization": "University Second Prize"
       },
       {
         "title": "Academic Second-Class Scholarship",
@@ -182,13 +187,69 @@
         "year": "2024 – 2025"
       },
       {
+        "title": "FLTRP·ETIC Cup",
+        "organization": "University Third Prize"
+      },
+      {
         "title": "Outstanding Social Practice Team",
         "organization": "University-level · twice",
         "year": "2025"
+      },
+      {
+        "title": "School of Information Engineering Science and Technology Innovation Competition",
+        "organization": "School First Prize"
       }
     ]
   },
   "experience": [
+    {
+      "organization": "PicWizAI",
+      "role": "Product Operations Intern · Overseas Markets",
+      "year": "Intern",
+      "period": "2026.11 — 2026.12",
+      "details": [
+        {
+          "label": "Competitive research: ",
+          "text": "Compared how competing AI photo editors presented features and use cases on overseas social accounts."
+        },
+        {
+          "label": "Account management: ",
+          "text": "Studied how popular posts illustrated before-and-after edits and planned content around the results users wanted to achieve."
+        }
+      ]
+    },
+    {
+      "organization": "Xuexitong",
+      "role": "Product Operations Intern · Xiaohongshu",
+      "year": "Intern",
+      "period": "2025.12 — 2026.03",
+      "details": [
+        {
+          "label": "Content research: ",
+          "text": "Compared headlines, cover images and post structures in popular Xiaohongshu posts about study tools to identify student needs."
+        },
+        {
+          "label": "Account management: ",
+          "text": "Planned posts around everyday study problems and explained how to use relevant features step by step."
+        }
+      ]
+    },
+    {
+      "organization": "DiDi",
+      "role": "Campus Ambassador",
+      "year": "Campus",
+      "period": "2023 — 2024",
+      "details": [
+        {
+          "label": "Campus outreach: ",
+          "text": "Promoted DiDi student offers and campaigns on campus and explained how to participate."
+        },
+        {
+          "label": "Liaison: ",
+          "text": "Coordinated promotional information between DiDi and campus event organizers."
+        }
+      ]
+    },
     {
       "organization": "Youth League Publicity Department, Minzu University of China",
       "role": "Head",
@@ -245,6 +306,40 @@
     }
   ],
   "projects": [
+    {
+      "id": "agd",
+      "title": "AIguardian Drive",
+      "meta": "AI / UX",
+      "subtitle": "Driving behaviour and safety feedback",
+      "images": [
+        "cases/detection.webp",
+        "cases/dashboard.webp",
+        "cases/report.webp",
+        "cases/rewards.webp"
+      ],
+      "text": "The detector flags distractions such as phone use. Drivers can review alerts, high-risk routes and suggestions in the app, then redeem safe-driving points.",
+      "tags": [
+        "AI",
+        "Computer vision",
+        "Mobile UI"
+      ]
+    },
+    {
+      "id": "petnet",
+      "title": "Petnet Smart Feeder",
+      "meta": "IoT",
+      "subtitle": "Scheduled feeding with weight feedback",
+      "images": [
+        "cases/pet1.webp",
+        "cases/pet58.webp"
+      ],
+      "text": "At the scheduled time, the controller starts the stepper motor. A weight sensor tracks the portion so dispensing stops at the target weight. A display and voice prompts communicate device status.",
+      "tags": [
+        "STM32",
+        "HX711",
+        "Embedded systems"
+      ]
+    },
     {
       "id": "yunjin",
       "title": "Yunjin Jingwei",
